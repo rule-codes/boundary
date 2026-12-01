@@ -1,0 +1,9 @@
+description: "Rectangle edges and corners for Swift — the Edge and Corner views of a 2D boundary."
+topics:
+  - primitives
+  - boundary
+  - geometry
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
