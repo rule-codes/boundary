@@ -63,6 +63,10 @@ extension Boundary.Edge {
     extension Boundary.Edge: Swift::Codable {}
 #endif
 
+extension Boundary::Boundary.Edge: Swift::Comparable {}
+
+extension Boundary::Boundary.Edge: Swift::Hashable {}
+
 #if Facet
     public import Axis
     public import Direction

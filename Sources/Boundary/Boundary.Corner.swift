@@ -69,6 +69,10 @@ extension Boundary.Corner {
     extension Boundary.Corner: Swift::Codable {}
 #endif
 
+extension Boundary::Boundary.Corner: Swift::Comparable {}
+
+extension Boundary::Boundary.Corner: Swift::Hashable {}
+
 #if Orthant
     public import Orthant
 

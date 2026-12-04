@@ -11,13 +11,7 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Boundary", targets: ["Boundary"]),
-
-        .library(
-            name: "Boundary Foundation Integration",
-            targets: ["Boundary Foundation Integration"]
-        ),
-        .library(name: "Boundary Test Support", targets: ["Boundary Test Support"]),
+        .library(name: "Boundary", targets: ["Boundary"])
     ],
     traits: [
         .trait(name: "Facet", description: "Facet integration"),
@@ -28,7 +22,6 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/axis", branch: "main"),
         .package(url: "https://github.com/rule-codes/direction", branch: "main"),
         .package(url: "https://github.com/rule-codes/orthant", branch: "main"),
-
     ],
     targets: [
         .target(
@@ -38,50 +31,19 @@ let package = Package(
                 .product(name: "Axis", package: "axis"),
                 .product(name: "Direction", package: "direction"),
                 .product(name: "Orthant", package: "orthant"),
-
             ],
             path: "Sources/Boundary"
-        ),
-
-        .target(
-            name: "Boundary Foundation Integration",
-            dependencies: [
-                .target(name: "Boundary")
-            ],
-            path: "Sources/Boundary Foundation Integration"
-        ),
-        .target(
-            name: "Boundary Test Support",
-            dependencies: [
-                .target(name: "Boundary")
-            ],
-            path: "Tests/Support"
         ),
         .testTarget(
             name: "Boundary Tests",
             dependencies: [
                 .target(name: "Boundary"),
-                .target(name: "Boundary Test Support"),
-            ],
-            path: "Tests/Boundary Tests"
-        ),
-        .testTarget(
-            name: "Boundary Facet Tests",
-            dependencies: [
-                .target(name: "Boundary"),
                 .product(name: "Facet", package: "facet"),
                 .product(name: "Axis", package: "axis"),
                 .product(name: "Direction", package: "direction"),
-            ],
-            path: "Tests/Boundary Facet Tests"
-        ),
-        .testTarget(
-            name: "Boundary Orthant Tests",
-            dependencies: [
-                .target(name: "Boundary"),
                 .product(name: "Orthant", package: "orthant"),
             ],
-            path: "Tests/Boundary Orthant Tests"
+            path: "Tests/Boundary Tests"
         ),
     ],
     swiftLanguageModes: [.v6]
