@@ -1,6 +1,6 @@
 # boundary
 
-Use this package when you need to name one side or one corner of a rectangle: start from `Boundary.Edge` for sides and `Boundary.Corner` for corners. For faces and sign patterns of an n-dimensional box, use the siblings swift-facet (`Facet`) and swift-orthant (`Orthant`) instead; the `Facet` and `Orthant` traits connect this package's types to the two-dimensional cases of those.
+Use this package when you need to name one side or one corner of a rectangle: start from `Boundary.Edge` for sides and `Boundary.Corner` for corners. For faces and sign patterns of an n-dimensional box, use the siblings facet (`Facet`) and orthant (`Orthant`) instead; the `Facet` and `Orthant` traits connect this package's types to the two-dimensional cases of those.
 
 ## Laws
 
