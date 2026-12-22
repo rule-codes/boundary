@@ -42,27 +42,9 @@ extension Boundary.Corner {
         }
     }
 
-    @inlinable public static func == (lhs: Boundary.Corner, rhs: Boundary.Corner) -> Bool {
-        lhs._rank == rhs._rank
-    }
-
     @inlinable public static func < (lhs: Boundary.Corner, rhs: Boundary.Corner) -> Bool {
         lhs._rank < rhs._rank
     }
-
-    @inlinable public static func <= (lhs: Boundary.Corner, rhs: Boundary.Corner) -> Bool {
-        lhs._rank <= rhs._rank
-    }
-
-    @inlinable public static func > (lhs: Boundary.Corner, rhs: Boundary.Corner) -> Bool {
-        lhs._rank > rhs._rank
-    }
-
-    @inlinable public static func >= (lhs: Boundary.Corner, rhs: Boundary.Corner) -> Bool {
-        lhs._rank >= rhs._rank
-    }
-
-    @inlinable public func hash(into hasher: inout Hasher) { hasher.combine(_rank) }
 }
 
 #if !hasFeature(Embedded)

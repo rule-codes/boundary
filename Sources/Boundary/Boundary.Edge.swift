@@ -36,27 +36,9 @@ extension Boundary.Edge {
         }
     }
 
-    @inlinable public static func == (lhs: Boundary.Edge, rhs: Boundary.Edge) -> Bool {
-        lhs._rank == rhs._rank
-    }
-
     @inlinable public static func < (lhs: Boundary.Edge, rhs: Boundary.Edge) -> Bool {
         lhs._rank < rhs._rank
     }
-
-    @inlinable public static func <= (lhs: Boundary.Edge, rhs: Boundary.Edge) -> Bool {
-        lhs._rank <= rhs._rank
-    }
-
-    @inlinable public static func > (lhs: Boundary.Edge, rhs: Boundary.Edge) -> Bool {
-        lhs._rank > rhs._rank
-    }
-
-    @inlinable public static func >= (lhs: Boundary.Edge, rhs: Boundary.Edge) -> Bool {
-        lhs._rank >= rhs._rank
-    }
-
-    @inlinable public func hash(into hasher: inout Hasher) { hasher.combine(_rank) }
 }
 
 #if !hasFeature(Embedded)

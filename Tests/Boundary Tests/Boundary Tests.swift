@@ -17,3 +17,15 @@ extension `Boundary Tests` {
         }
     }
 }
+
+extension `Boundary Tests` {
+    @Suite
+    struct Corners {
+
+        @Test
+        func `A corner says which side of each axis it lies on`() {
+            #expect(Boundary.Corner.allCases.filter(\.isTop) == [.topLeft, .topRight])
+            #expect(Boundary.Corner.allCases.filter(\.isLeft) == [.topLeft, .bottomLeft])
+        }
+    }
+}
