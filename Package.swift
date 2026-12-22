@@ -38,10 +38,8 @@ let package = Package(
             name: "Boundary Tests",
             dependencies: [
                 .target(name: "Boundary"),
-                .product(name: "Facet", package: "facet"),
                 .product(name: "Axis", package: "axis"),
                 .product(name: "Direction", package: "direction"),
-                .product(name: "Orthant", package: "orthant"),
             ],
             path: "Tests/Boundary Tests"
         ),
