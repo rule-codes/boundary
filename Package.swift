@@ -27,10 +27,18 @@ let package = Package(
         .target(
             name: "Boundary",
             dependencies: [
-                .product(name: "Facet", package: "facet"),
-                .product(name: "Axis", package: "axis"),
-                .product(name: "Direction", package: "direction"),
-                .product(name: "Orthant", package: "orthant"),
+                .product(name: "Facet", package: "facet", condition: .when(traits: ["Facet"])),
+                .product(name: "Axis", package: "axis", condition: .when(traits: ["Facet"])),
+                .product(
+                    name: "Direction",
+                    package: "direction",
+                    condition: .when(traits: ["Facet"])
+                ),
+                .product(
+                    name: "Orthant",
+                    package: "orthant",
+                    condition: .when(traits: ["Orthant"])
+                ),
             ],
             path: "Sources/Boundary"
         ),
@@ -38,8 +46,12 @@ let package = Package(
             name: "Boundary Tests",
             dependencies: [
                 .target(name: "Boundary"),
-                .product(name: "Axis", package: "axis"),
-                .product(name: "Direction", package: "direction"),
+                .product(name: "Axis", package: "axis", condition: .when(traits: ["Facet"])),
+                .product(
+                    name: "Direction",
+                    package: "direction",
+                    condition: .when(traits: ["Facet"])
+                ),
             ],
             path: "Tests/Boundary Tests"
         ),
